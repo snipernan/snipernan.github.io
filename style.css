@@ -35,12 +35,15 @@ main{grid-column:2;min-width:0}
 #about strong{font-weight:485}
 #about a:not(#email){white-space:nowrap}
 #email{overflow-wrap:anywhere}
-#publications,#education{position:relative;margin-top:3.3rem}
+#publications,#champ-512,#education{position:relative;margin-top:3.3rem}
+.highlight strong{font-weight:520;white-space:nowrap}
+.highlight .record{margin-top:.32rem;color:#58554f;font-size:.94rem;text-wrap:pretty}
+.record time,.record a{white-space:nowrap}
 #research{position:absolute;top:0}
 h2{font:400 1.52rem/1.25 Georgia,"Times New Roman","Songti SC",serif;border-bottom:1px solid var(--rule);padding-bottom:.78rem;margin-bottom:1.55rem;letter-spacing:-.018em;color:#292722}
 h3{font:inherit}
 h3 a{font-weight:470}
-article,.degree{padding-left:.5rem;line-height:1.5}
+article,.degree,.highlight{padding-left:.5rem;line-height:1.5}
 article + article{margin-top:1.5rem}
 .me{text-decoration:underline;text-underline-offset:.12em}
 .venue{font-weight:435}
@@ -68,12 +71,17 @@ pre{font:.9rem/1.5 Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywher
   .resources span{display:none}
   nav{justify-content:center;flex-wrap:wrap;gap:1rem 1.18rem;margin:2.1rem 0 1.8rem;min-height:0}
   .actions a,.actions button{padding:.21rem .43rem}
-  #publications,#education{margin-top:2.45rem}
+  #publications,#champ-512,#education{margin-top:2.45rem}
   h2{font-size:1.42rem;margin-bottom:1.15rem}
-  article,.degree{padding-left:0}
+  article,.degree,.highlight{padding-left:0}
 }
-@media(max-width:25rem){nav{font-size:.94rem;gap:.8rem .94rem}}
-@media(max-width:22rem){nav{gap:.7rem;font-size:.9rem}.page{width:90%}}
+@media(max-width:35rem){
+  .record span:last-of-type{display:none}
+  .record time{display:block}
+}
+@media(max-width:29rem){nav{font-size:.91rem;gap:.7rem .66rem;justify-content:space-between}nav button{font-size:inherit}}
+@media(max-width:23rem){nav{gap:.7rem .42rem;font-size:.89rem}.page{width:92%}}
+@media(max-width:21rem){nav{justify-content:center;gap:.6rem 1rem}nav button{flex-basis:100%}}
 @media print{
   html{background:white}
   .page{display:block;margin:0 auto}
