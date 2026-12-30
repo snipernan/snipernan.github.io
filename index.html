@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sunan Wang | Shandong University</title>
+  <meta name="description" content="Sunan Wang, PhD student at Shandong University. Research on machine learning security and model extraction.">
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="preload" href="roboto-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script src="profile.js" defer></script>
+</head>
+<body>
+  <div class="page">
+    <header class="profile">
+      <h1><strong>Sunan</strong> Wang</h1>
+      <div class="portrait">
+        <img src="sunan-wang.jpg" alt="Sunan Wang" width="551" height="594" fetchpriority="high">
+      </div>
+      <div class="resources">
+        <a href="mailto:sunan.wang@mail.sdu.edu.cn" aria-label="Email Sunan Wang" title="sunan.wang@mail.sdu.edu.cn">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M1 5a2 2 0 0 1 2-2h18a2 2 0 0 1 2 2L12 13 1 5zm0 2.7 10.4 7.4a1 1 0 0 0 1.2 0L23 7.7V19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2z"/></svg>
+          <span data-zh="邮件">email</span>
+        </a>
+        <a href="https://arxiv.org/abs/2612.10948" aria-label="arXiv preprint" title="arXiv:2612.10948">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 1h10v7h6v15H4zM16 1l5 5h-5zM7 11v1.5h10V11zm0 4v1.5h10V15zm0 4v1.5h7V19z" fill-rule="evenodd"/></svg>
+          <span>arXiv</span>
+        </a>
+        <a href="https://www.en.sdu.edu.cn/" aria-label="Shandong University" title="Shandong University">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1 1 6v2h22V6zM3 9h3v9H3zm5 0h3v9H8zm5 0h3v9h-3zm5 0h3v9h-3zM2 19h20v2H2zm-1 2h22v2H1z"/></svg>
+          <span data-zh="山东大学">Shandong University</span>
+        </a>
+      </div>
+    </header>
+    <nav aria-label="Main">
+      <a href="#about" data-zh="简介">About</a>
+      <a href="#publications" data-zh="论文">Publications</a>
+      <a href="#education" data-zh="教育经历">Education</a>
+      <button id="language" type="button" lang="zh-CN" aria-label="切换为中文" hidden>中文</button>
+    </nav>
+    <main>
+      <section id="about" aria-label="About">
+        <p lang="en">I am a PhD student at <a href="https://www.en.sdu.edu.cn/">Shandong University</a>, where I study machine learning security. I began my PhD in 2025.</p>
+        <p lang="zh-CN" hidden>我于 2025 年进入<a href="https://www.sdu.edu.cn/">山东大学</a>攻读博士学位，研究方向是机器学习安全。</p>
+        <p lang="en">My research focuses on <strong>model extraction</strong>. How much of a language model can we reconstruct from its outputs? Shi Tang and I explore this question in our <a href="https://arxiv.org/abs/2612.10948">work on GPT-2</a>.</p>
+        <p lang="zh-CN" hidden>我主要研究<strong>模型提取</strong>。从语言模型的输出中，我们能还原多少内部参数？我和 Shi Tang 以 <a href="https://arxiv.org/abs/2612.10948">GPT-2</a> 为例研究了这个问题。</p>
+        <p class="reach"><span data-zh="欢迎来信交流研究，邮箱为">If you’d like to discuss research, please email me at </span><a id="email" href="mailto:sunan.wang@mail.sdu.edu.cn">sunan.wang@mail.sdu.edu.cn</a><span data-zh="。">.</span><button type="button" class="copy" aria-label="Copy email address" title="Copy email address" data-copy="email" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5V4a1 1 0 0 0-1-1H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2"/></svg></button></p>
+      </section>
+      <section id="publications" aria-labelledby="pub-title">
+        <span id="research"></span>
+        <h2 id="pub-title" data-zh="论文与预印本">Publications &amp; Preprints</h2>
+        <article>
+          <h3><a href="https://arxiv.org/abs/2612.10948">Full-parameter Extraction of GPT-2</a></h3>
+          <p>Shi Tang, <span class="me">Sunan Wang</span></p>
+          <p class="venue"><span data-zh="arXiv 预印本">arXiv preprint</span>, <time datetime="2026-12-07" data-zh="2026 年 12 月">December 2026</time></p>
+          <div class="actions">
+            <a href="https://arxiv.org/pdf/2612.10948" aria-label="Paper PDF">pdf</a>
+            <a href="https://arxiv.org/abs/2612.10948" data-zh="摘要">abstract</a>
+            <button class="cite" type="button" aria-controls="citation-gpt2" aria-expanded="false" hidden>BibTeX</button>
+          </div>
+          <div class="citation" id="citation-gpt2" hidden>
+            <button class="copy" type="button" data-copy="bibtex" aria-label="Copy BibTeX" title="Copy BibTeX" hidden>
+              <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5V4a1 1 0 0 0-1-1H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2"/></svg>
+            </button>
+            <pre id="bibtex">@misc{tang2026fullparameter,
+  title = {Full-parameter Extraction of {GPT-2}},
+  author = {Shi Tang and Sunan Wang},
+  year = {2026},
+  eprint = {2612.10948},
+  archivePrefix = {arXiv},
+  primaryClass = {cs.CR},
+  url = {https://arxiv.org/abs/2612.10948}
+}</pre>
+          </div>
+        </article>
+        <article id="softmax-attention">
+          <h3><a href="https://eprint.iacr.org/2026/1678">Cryptanalytic Extraction of Multi-Head Softmax Attention Models</a></h3>
+          <p><span class="me">Sunan Wang</span>, Hao Lei, Longxiang Wei, Qun Liu, Kai Hu, Meiqin Wang</p>
+          <p class="venue"><span data-zh="IACR ePrint 预印本 2026/1678">IACR ePrint 2026/1678</span>, <time datetime="2026-08" data-zh="2026 年 8 月">August 2026</time></p>
+          <div class="actions">
+            <a href="https://eprint.iacr.org/2026/1678" data-zh="摘要与全文">abstract &amp; PDF</a>
+            <button class="cite" type="button" aria-controls="citation-softmax" aria-expanded="false" hidden>BibTeX</button>
+          </div>
+          <div class="citation" id="citation-softmax" hidden>
+            <button class="copy" type="button" data-copy="bibtex-softmax" aria-label="Copy BibTeX" title="Copy BibTeX" hidden>
+              <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5V4a1 1 0 0 0-1-1H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2"/></svg>
+            </button>
+            <pre id="bibtex-softmax">@misc{cryptoeprint:2026/1678,
+  author = {Sunan Wang and Hao Lei and Longxiang Wei and Qun Liu and Kai Hu and Meiqin Wang},
+  title = {Cryptanalytic Extraction of Multi-Head Softmax Attention Models},
+  howpublished = {Cryptology {ePrint} Archive, Paper 2026/1678},
+  year = {2026},
+  url = {https://eprint.iacr.org/2026/1678}
+}</pre>
+          </div>
+        </article>
+      </section>
+      <section id="education" aria-labelledby="edu-title">
+        <h2 id="edu-title" data-zh="教育经历">Education</h2>
+        <div class="degree">
+          <p><a data-zh="山东大学" href="https://www.en.sdu.edu.cn/">Shandong University</a><span data-zh="，博士研究生">, PhD student</span></p>
+          <span data-zh="2025 年至今">2025 – present</span>
+        </div>
+      </section>
+    </main>
+  </div>
+  <div id="status" role="status" aria-live="polite"></div>
+</body>
+</html>
